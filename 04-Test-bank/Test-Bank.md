@@ -843,7 +843,7 @@ Stage 2 numbered each chapter from 1 again, so "Q13" was ambiguous. Use this tab
 | Stage 2 Test Bank, Chapter 1 (Hardware) | 1 → 1, 2 → 2, 3 → 3, 4 → 4, 5 → 5, 6 → 6, 7 → 7, 8 → 8, 9 → 9, 10 → 10, 11 → 22, 12 → 23, 13 → 24, 14 → 25, 15 → 26, 16 → 27, 17 → 28, 18 → 29, 19 → 30, 20 → 31, 21 → 44, 22 → 45, 23 → 46 |
 | Networks Test Bank V2.0 | 1 → 50, 2 → 51, 3 → 52, 4 → 53, 5 → 54, 6 → 55, 7 → 56, 8 → 57, 9 → 58, 10 → 59, 11 → 61, 12 → 62, 13 → 63, 14 → 64, 15 → 65, 16 → 66, 17 → 67, 18 → 68, 19 → 69, 20 → 70, 21 → 72, 22 → 73, 23 → 74 |
 | Stage 2 Test Bank, Chapter 3 (Behaviorist AI) | 1 → 75, 2 → 76, 3 → 77, 4 → 78, 5 → 79, 6 → 80, 7 → 81, 8 → 82, 9 → 83, 10 → 84, 11 → 85, 12 → 86, 13 → 87, 14 → 88, 15 → 89, 16 → 90, 17 → 91, 18 → 92, 19 → 93, 20 → 94, 21 → 95, 22 → 96, 23 → 97 |
-| Section 1.7 draft (Merey) | S7-TF1 → 12, S7-TF2 → 13, S7-TF3 → 14, S7-TF4 → 15, S7-TF5 → 16, S7-TF6 → 17, S7-TF7 → 18, S7-TF10 → 19, S7-TF11 → 20, S7-TF12 → 21, S7-MC1 → 32, S7-MC2 → 33, S7-MC3 → 34, S7-MC4 → 35, S7-MC5 → 36, S7-MC6 → 37, S7-MC7 → 38, S7-MC8 → 39, S7-MC9 → 40, S7-MC10 → 41, S7-MC11 → 42, S7-MC12 → 43, S7-OE1 → 47, S7-OE2 → 48, S7-OE3 → 49 |
+| Section 1.7 draft | S7-TF1 → 12, S7-TF2 → 13, S7-TF3 → 14, S7-TF4 → 15, S7-TF5 → 16, S7-TF6 → 17, S7-TF7 → 18, S7-TF10 → 19, S7-TF11 → 20, S7-TF12 → 21, S7-MC1 → 32, S7-MC2 → 33, S7-MC3 → 34, S7-MC4 → 35, S7-MC5 → 36, S7-MC6 → 37, S7-MC7 → 38, S7-MC8 → 39, S7-MC9 → 40, S7-MC10 → 41, S7-MC11 → 42, S7-MC12 → 43, S7-OE1 → 47, S7-OE2 → 48, S7-OE3 → 49 |
 
 New in Stage 3 (to cover sections that had no question): Q11 [1.6.1], Q60 [2.3.6], Q71 [2.1.2].
 
