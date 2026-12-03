@@ -836,8 +836,7 @@
 
 ## Appendix: old question numbers
 
-Stage 2 numbered each chapter from 1 again, so "Q13" was ambiguous. This table gives the new number of every old question. (for example, the echo-time question that was "Chapter 3, Q13" in Stage 2 is now **Q87**).
-
+Stage 2 numbered each chapter from 1 again, so "Q13" was ambiguous. This table gives the new number of every old question (for example, the echo-time question that was "Chapter 3, Q13" in Stage 2 is now **Q87**).
 | Source | Old numbers → new numbers |
 |---|---|
 | Stage 2 Test Bank, Chapter 1 (Hardware) | 1 → 1, 2 → 2, 3 → 3, 4 → 4, 5 → 5, 6 → 6, 7 → 7, 8 → 8, 9 → 9, 10 → 10, 11 → 22, 12 → 23, 13 → 24, 14 → 25, 15 → 26, 16 → 27, 17 → 28, 18 → 29, 19 → 30, 20 → 31, 21 → 44, 22 → 45, 23 → 46 |
