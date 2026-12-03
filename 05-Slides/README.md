@@ -11,4 +11,4 @@ The slide deck is submitted under the **PPT Slides** assignment on the course Le
 | Content source | The Markdown chapters in [`03-Study-guide/`](../03-Study-guide/); figures from [`assets/`](../assets/) |
 | Topic-by-topic mapping | [RESOURCE-MAP.md](../RESOURCE-MAP.md) |
 
-Before the final slide submission, apply the Stage 3 corrections listed at the end of [RESOURCE-MAP.md](../RESOURCE-MAP.md#corrections-in-stage-3-that-the-other-resources-must-follow) (Test Bank numbers, PWM wording, answer slides for the "Your turn" prompts).
+
